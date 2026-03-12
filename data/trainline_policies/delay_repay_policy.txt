@@ -1,0 +1,60 @@
+DELAY REPAY POLICY
+
+Last updated: January 2025
+
+1. WHAT IS DELAY REPAY?
+Delay Repay is a compensation scheme that entitles passengers to a refund if their train is delayed. The scheme is operated by individual Train Operating Companies (TOCs) but Trainline facilitates claims on your behalf.
+
+2. ELIGIBILITY
+You are eligible for Delay Repay compensation if:
+- Your train arrives at your destination 15 minutes or more late.
+- You have a valid ticket for the journey.
+- The delay is not caused by extraordinary circumstances outside the railway's control (e.g., extreme weather events, act of terrorism).
+
+3. COMPENSATION AMOUNTS
+Compensation is calculated based on the delay duration:
+
+| Delay Duration       | Compensation                        |
+|----------------------|-------------------------------------|
+| 15–29 minutes        | 25% of the single fare              |
+| 30–59 minutes        | 50% of the single fare              |
+| 60–119 minutes       | 100% of the single fare             |
+| 120 minutes or more  | 100% of the return fare             |
+
+4. SEASON TICKET HOLDERS
+Season ticket holders are entitled to Delay Repay compensation proportional to the daily cost of their season ticket.
+- Daily cost is calculated as: Season ticket cost divided by number of working days covered.
+- Compensation rates apply in the same way as single/return tickets.
+
+5. HOW TO CLAIM
+Step 1: Keep your ticket or take a screenshot of your e-ticket.
+Step 2: Note the time your train actually arrived at your destination.
+Step 3: Submit your claim within 28 days of the delayed journey via:
+  - Trainline app: Go to 'My Tickets' → Select delayed journey → 'Claim Delay Repay'
+  - Trainline website: Log in → 'My Bookings' → Select journey → 'Delay Repay Claim'
+  - By email: delayrepay@trainline.com
+
+6. CLAIM PROCESSING
+- Claims are typically processed within 20 working days.
+- Compensation can be paid by bank transfer, PayPal, or rail travel vouchers.
+- You will receive an email confirmation once your claim is submitted and once it is processed.
+
+7. ADVANCE TICKET HOLDERS
+Advance ticket holders are eligible for Delay Repay even though their ticket is otherwise non-refundable.
+- Compensation is based on the cost of the Advance ticket paid.
+
+8. AUTOMATED DELAY DETECTION
+Trainline's system automatically detects delays on many routes. When a delay is detected, eligible customers may receive a prompt to submit a claim or even receive automatic compensation.
+
+9. REJECTED CLAIMS
+If your claim is rejected, you have the right to:
+- Request a review by Trainline's customer service team.
+- Escalate to the relevant Train Operating Company.
+- Contact the Rail Ombudsman for independent adjudication.
+
+10. EXTRAORDINARY CIRCUMSTANCES
+Delay Repay does not apply when delays are caused by:
+- Severe weather (flooding, heavy snowfall beyond forecast levels).
+- Industrial action (strikes) by third parties.
+- Acts of terrorism or major incidents.
+- Infrastructure damage caused by third parties.

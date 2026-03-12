@@ -1,0 +1,40 @@
+{
+  "cities": {
+    "Paris": [
+      ["Eiffel Tower & Champ de Mars", "Climb the tower or picnic below. Best at sunset."],
+      ["Louvre Museum", "World's largest art museum. Book tickets in advance."],
+      ["Montmartre & Sacré-Cœur", "Bohemian neighbourhood with stunning views."],
+      ["Seine River Cruise", "1-hour cruise past Notre-Dame and key landmarks."],
+      ["Musée d'Orsay", "Impressionist masterpieces - Monet, Van Gogh, Renoir."],
+      ["Palace of Versailles", "Day trip - book the skip-the-line pass."],
+      ["Le Marais & Île Saint-Louis", "Medieval streets, boutiques, and the best falafel."]
+    ],
+    "Rome": [
+      ["Colosseum & Roman Forum", "Book timed entry tickets well in advance."],
+      ["Vatican Museums & Sistine Chapel", "Book skip-the-line tickets. Dress modestly."],
+      ["Pantheon & Piazza Navona", "Free entry to the Pantheon; baroque fountains nearby."],
+      ["Trastevere Evening Walk", "Cobblestone streets, local restaurants, vibrant nightlife."],
+      ["Borghese Gallery", "Must book in advance - outstanding Bernini sculptures."],
+      ["Palatine Hill & Circus Maximus", "Ancient chariot-racing arena and hilltop gardens."],
+      ["Day trip to Pompeii", "Train from Roma Termini (1h 10m). Volcanic history."]
+    ],
+    "Barcelona": [
+      ["Sagrada Família", "Gaudí's masterpiece. Book tickets months in advance."],
+      ["Park Güell", "Mosaic terraces and city panoramas. Book ahead."],
+      ["Las Ramblas & Gothic Quarter", "Stroll the famous boulevard and medieval streets."],
+      ["Barceloneta Beach", "Urban beach - sunbathe, swim, and eat fresh seafood."],
+      ["Picasso Museum", "Extensive collection housed in a medieval palace."],
+      ["Montjuïc Castle", "Funicular ride and views over the harbour."],
+      ["Camp Nou Tour", "Football museum and stadium tour for sports fans."]
+    ],
+    "Amsterdam": [
+      ["Rijksmuseum", "Dutch masters including Rembrandt and Vermeer."],
+      ["Anne Frank House", "Book tickets online well in advance."],
+      ["Canal Cruise", "See the city from its famous waterways."],
+      ["Van Gogh Museum", "Largest collection of Van Gogh's works. Book ahead."],
+      ["Vondelpark & Jordaan", "Relax in the park then explore artisan shops and cafes."],
+      ["Heineken Experience", "Interactive brewery tour in the historic brewery."],
+      ["Day trip to Keukenhof", "World's largest flower garden - seasonal (Mar-May)."]
+    ]
+  }
+}

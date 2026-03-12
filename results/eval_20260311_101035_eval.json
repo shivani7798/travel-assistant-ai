@@ -1,0 +1,48 @@
+{
+  "timestamp_utc": "2026-03-11T10:10:35.242022+00:00",
+  "run_name": "eval",
+  "mlflow_run_id": null,
+  "metrics": {
+    "num_questions": 1,
+    "retrieval_accuracy": 0.0,
+    "answer_quality": 0.6,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 1.0,
+    "avg_latency_cold_seconds": 0.0,
+    "avg_latency_cached_seconds": 0.0,
+    "avg_latency_cold_ms": 0.0,
+    "avg_latency_cached_ms": 0.012,
+    "cache_hit_rate": 0.0,
+    "cache_hit_rate_eligible": 0.0,
+    "cache_eligible_questions": 1,
+    "fallback_rate": 0.0,
+    "answer_relevance": 1.0,
+    "hallucination_proxy": 0.0,
+    "avg_latency_seconds": 0.0
+  },
+  "results": [
+    {
+      "id": "q1",
+      "category": "refund",
+      "question": "Can I refund?",
+      "answer": "Yes you can get a refund on advance tickets.",
+      "sources": [],
+      "metrics": {
+        "answer_relevance": 1.0,
+        "retrieval_hit": false,
+        "answer_quality": 0.6,
+        "hallucination_rate": 0.0,
+        "refusal_correct": null,
+        "fallback_detected": false
+      },
+      "performance": {
+        "cold_latency_seconds": 0.0,
+        "cached_latency_seconds": 0.0,
+        "cold_latency_ms": 0.0,
+        "cached_latency_ms": 0.012,
+        "cache_hit": false,
+        "cache_eligible": true
+      }
+    }
+  ]
+}

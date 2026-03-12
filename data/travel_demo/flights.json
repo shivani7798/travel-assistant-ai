@@ -1,0 +1,29 @@
+{
+  "cities": {
+    "Paris": [
+      {"airline": "Air France", "flight": "AF 123", "depart": "08:00", "arrive": "10:30", "duration": "2h 30m", "price_gbp": 185},
+      {"airline": "British Airways", "flight": "BA 456", "depart": "12:15", "arrive": "14:45", "duration": "2h 30m", "price_gbp": 210},
+      {"airline": "EasyJet", "flight": "EZY 789", "depart": "17:00", "arrive": "19:30", "duration": "2h 30m", "price_gbp": 145}
+    ],
+    "Rome": [
+      {"airline": "ITA Airways", "flight": "AZ 234", "depart": "07:30", "arrive": "11:00", "duration": "3h 30m", "price_gbp": 195},
+      {"airline": "Ryanair", "flight": "FR 567", "depart": "14:00", "arrive": "17:30", "duration": "3h 30m", "price_gbp": 89},
+      {"airline": "British Airways", "flight": "BA 890", "depart": "10:00", "arrive": "13:30", "duration": "3h 30m", "price_gbp": 240}
+    ],
+    "Barcelona": [
+      {"airline": "Vueling", "flight": "VY 345", "depart": "06:45", "arrive": "10:00", "duration": "3h 15m", "price_gbp": 110},
+      {"airline": "British Airways", "flight": "BA 012", "depart": "11:30", "arrive": "14:45", "duration": "3h 15m", "price_gbp": 185},
+      {"airline": "EasyJet", "flight": "EZY 678", "depart": "18:00", "arrive": "21:15", "duration": "3h 15m", "price_gbp": 95}
+    ],
+    "Amsterdam": [
+      {"airline": "KLM", "flight": "KL 101", "depart": "09:00", "arrive": "11:15", "duration": "2h 15m", "price_gbp": 165},
+      {"airline": "EasyJet", "flight": "EZY 202", "depart": "13:30", "arrive": "15:45", "duration": "2h 15m", "price_gbp": 98},
+      {"airline": "British Airways", "flight": "BA 303", "depart": "18:00", "arrive": "20:15", "duration": "2h 15m", "price_gbp": 195}
+    ]
+  },
+  "default": [
+    {"airline": "British Airways", "flight": "BA 100", "depart": "08:00", "arrive": "11:00", "duration": "3h 00m", "price_gbp": 220},
+    {"airline": "EasyJet", "flight": "EZY 200", "depart": "13:00", "arrive": "16:00", "duration": "3h 00m", "price_gbp": 130},
+    {"airline": "Ryanair", "flight": "FR 300", "depart": "18:00", "arrive": "21:00", "duration": "3h 00m", "price_gbp": 85}
+  ]
+}

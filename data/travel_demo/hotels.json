@@ -1,0 +1,30 @@
+{
+  "cities": {
+    "Paris": [
+      {"name": "Hôtel du Marais", "stars": 3, "price": 95, "area": "Le Marais", "amenities": "WiFi, Breakfast, City views"},
+      {"name": "Paris Inn Opéra", "stars": 3, "price": 110, "area": "Opéra", "amenities": "WiFi, Bar, 24h reception"},
+      {"name": "Le Grand Paris", "stars": 4, "price": 185, "area": "Champs-Élysées", "amenities": "WiFi, Spa, Restaurant"},
+      {"name": "Ibis Paris Centre", "stars": 2, "price": 75, "area": "Bastille", "amenities": "WiFi, Café"}
+    ],
+    "Rome": [
+      {"name": "Hotel Colosseo", "stars": 3, "price": 90, "area": "Near Colosseum", "amenities": "WiFi, Breakfast"},
+      {"name": "Roma Boutique Hotel", "stars": 4, "price": 160, "area": "Trastevere", "amenities": "WiFi, Rooftop bar, Restaurant"},
+      {"name": "Vatican View Hostel", "stars": 2, "price": 55, "area": "Vatican", "amenities": "WiFi, Shared kitchen"}
+    ],
+    "Barcelona": [
+      {"name": "Hotel Barcelona City", "stars": 3, "price": 100, "area": "Gothic Quarter", "amenities": "WiFi, Pool, Restaurant"},
+      {"name": "Barceloneta Beach Hotel", "stars": 4, "price": 155, "area": "Barceloneta", "amenities": "WiFi, Beachfront, Spa"},
+      {"name": "Budget Inn BCN", "stars": 2, "price": 65, "area": "Eixample", "amenities": "WiFi, Breakfast"}
+    ],
+    "Amsterdam": [
+      {"name": "Hotel V Nesplein", "stars": 4, "price": 145, "area": "City Centre", "amenities": "WiFi, Bar, Bicycle rental"},
+      {"name": "Meininger Amsterdam", "stars": 3, "price": 90, "area": "Oost", "amenities": "WiFi, Breakfast, Kitchen"},
+      {"name": "Amsterdam Budget Hotel", "stars": 2, "price": 70, "area": "Jordaan", "amenities": "WiFi"}
+    ]
+  },
+  "default_template": [
+    {"name": "{city} Grand Hotel", "stars": 4, "price": 175, "area": "City Centre", "amenities": "WiFi, Spa, Restaurant"},
+    {"name": "{city} Central Stay", "stars": 3, "price": 100, "area": "City Centre", "amenities": "WiFi, Breakfast"},
+    {"name": "{city} Budget Inn", "stars": 2, "price": 65, "area": "Near Station", "amenities": "WiFi"}
+  ]
+}
